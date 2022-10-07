@@ -58,4 +58,25 @@ flatpak run --command=nextcloudcmd com.nextcloud.desktopclient.nextcloud \
 
 # Sync Stardew Valley Mods
 
-WIP
+Keep Stardew Valley installed mods in sync on multiple devices.
+**Note:** SMAPI is not synced and needs to be updated individually on each device.
+
+## Set up folders in Nextcloud
+
+- Create `/steamdeck/Stardew Valley/Mods` folder structure on Nextcloud
+- Execute `nano ~/scripts/stardew-sync.sh`
+- Paste the following snippet
+```bash
+#!/bin/bash
+
+source ~/nextcloud-credentials.sh
+
+flatpak run --command=nextcloudcmd com.nextcloud.desktopclient.nextcloud \
+--path "/steamdeck/Stardew Valley/Mods" \
+-u "${NC_USER}" \
+-p "${NC_APP_PASSWORD}" \
+"/run/media/mmcblk0p1/steamapps/common/Stardew Valley/Mods" \
+"${NC_SERVER_URL}"
+```
+- Press `Ctrl+X` and `Y` to save and close the file
+- Execute `chmod +x ~/scripts/stardew-sync.sh` to make the file executable

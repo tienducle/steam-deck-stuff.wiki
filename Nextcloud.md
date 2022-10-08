@@ -71,6 +71,8 @@ Keep Stardew Valley installed mods in sync on multiple devices.
 
 source ~/nextcloud-credentials.sh
 
+mkdir -p "/run/media/mmcblk0p1/steamapps/common/Stardew Valley/Mods"
+
 flatpak run --command=nextcloudcmd com.nextcloud.desktopclient.nextcloud \
 --path "/steamdeck/Stardew Valley/Mods" \
 -u "${NC_USER}" \
@@ -78,5 +80,12 @@ flatpak run --command=nextcloudcmd com.nextcloud.desktopclient.nextcloud \
 "/run/media/mmcblk0p1/steamapps/common/Stardew Valley/Mods" \
 "${NC_SERVER_URL}"
 ```
+- If the game is installed on internal SSD, change the paths accordingly
 - Press `Ctrl+X` and `Y` to save and close the file
 - Execute `chmod +x ~/scripts/stardew-sync.sh` to make the file executable
+
+***
+
+# Sync Sims 4 saves
+
+WIP

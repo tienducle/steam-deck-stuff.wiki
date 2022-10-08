@@ -59,6 +59,7 @@ flatpak run --command=nextcloudcmd com.nextcloud.desktopclient.nextcloud \
 # Sync Stardew Valley Mods
 
 Keep Stardew Valley installed mods in sync on multiple devices.
+
 **Note:** SMAPI is not synced and needs to be updated individually on each device.
 
 ## Set up folders in Nextcloud

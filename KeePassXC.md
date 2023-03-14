@@ -1,0 +1,1 @@
+This page covers setting up KeePassXC to be used with a KeePass 2 database, protected with a keyfile and Yubikey, stored on a remote server.
